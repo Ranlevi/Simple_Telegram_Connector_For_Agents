@@ -1,0 +1,4 @@
+telegram-bridge.json
+telegram-inbox.json
+__pycache__/
+*.py[cod]
